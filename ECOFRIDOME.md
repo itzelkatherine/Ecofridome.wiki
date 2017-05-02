@@ -1,5 +1,7 @@
 Welcome to the Ecofridome wiki!
 
+![](https://api-2017.spaceappschallenge.org/team-photos/q3x4CcduNNYr8WtSUsAGFz0kcyc=/4552/width-800/)
+
 **ECOFRIDOME**
 
 The fusion between three of our three main goals on this project. Ecological, Friendly and Dome
@@ -30,7 +32,7 @@ Going up the main tube of the room, we find the second floor which will contain 
 
 The furniture designed in our habitat consists of modules that when coupled together will form a rectangular shape so that it can be used as a table for studying or eating, as well as as a ping-pong table or pool table . When removing the upper modules, this will enable its use as a sofa for the living room and in turn has compartments to store various items.
 
-![](https://api-2017.spaceappschallenge.org/team-photos/q3x4CcduNNYr8WtSUsAGFz0kcyc=/4552/width-800/)
+
 #DOME
 
 More than its physical figure in which it has been designed and constructed, behind its "Domed" shell figure, there is more than just an structure destined to our crew mates: Here will be the beginning of our TOMORROW.
