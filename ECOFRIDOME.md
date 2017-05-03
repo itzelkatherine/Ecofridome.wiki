@@ -1,13 +1,14 @@
 Welcome to the Ecofridome wiki!
 
 
-
 ![](https://api-2017.spaceappschallenge.org/team-photos/q3x4CcduNNYr8WtSUsAGFz0kcyc=/4552/width-800/)
 
 **ECOFRIDOME**
 
 The fusion between three of our three main goals on this project. Ecological, Friendly and Dome
 
+
+[CLICK HERE TO WATCH A PREVIEW VIDEO OF THE ECOFRIDOME](https://youtu.be/6zQ22V1GUZg)
 
 
 **_#ECOLOGICAL_**
