@@ -53,6 +53,11 @@ It does count with 1200 square-foot space distributed in order to serve to many 
 * 2x Bathrooms
 * A clinical station to collect data on each of the crew mates.
 
+![](https://api-2017.spaceappschallenge.org/stream-images/6NDB2WJPfzhKGO8erD_Q6pj9PCA=/2732/width-800/)
+![](https://api-2017.spaceappschallenge.org/stream-images/DQ9J7G_Zt05zr39k1kstdbfCNGI=/2731/width-800/)
+![](https://api-2017.spaceappschallenge.org/stream-images/Nvo_NePiGkmgkrXLYzJxW9KQry0=/2729/width-800/)
+![](https://api-2017.spaceappschallenge.org/stream-images/NM0frqt9YEM_rFQ4-X0bGvGNkX4=/2730/width-800/)
+
 _**TECHNOLOGY USED IN SPACE OPTIMIZATION AND MINIMIZATION IN ENERGY CONSUMPTION**_
 
 Next, we will explain each one of our prototypes that could be used for the mission:
